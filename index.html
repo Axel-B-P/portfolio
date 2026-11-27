@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Axel Bedogni Paz · Desarrollador Full Stack Jr.</title>
+<meta name="description" content="Portafolio de Axel Bedogni Paz: aplicaciones web completas y automatización de procesos.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💻</text></svg>">
+<style>
+:root{--bg:#ffffff;--surface:#f4f5fb;--text:#1f2937;--muted:#6b7280;--accent:#4f46e5;--accent-text:#ffffff;--border:#e5e7eb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1117;--surface:#181b25;--text:#e5e7eb;--muted:#9ca3af;--accent:#818cf8;--accent-text:#0f1117;--border:#2a2f3d}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.6;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--accent)}
+.wrap{max-width:960px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--border);z-index:5}
+nav{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav .links a{margin-left:18px;text-decoration:none;color:var(--muted);font-size:.95rem}
+nav .links a:hover{color:var(--accent)}
+.hero{padding:72px 0 48px}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;margin:0 0 12px}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:620px}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;background:var(--accent);color:var(--accent-text);text-decoration:none;font-weight:600;margin:8px 8px 0 0}
+.btn.alt{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+section{padding:48px 0;border-top:1px solid var(--border)}
+h2{margin:0 0 20px;font-size:1.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{background:var(--surface);border:1px solid var(--border);padding:4px 12px;border-radius:999px;font-size:.9rem}
+.project{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;margin-bottom:48px}
+.project.rev{grid-template-columns:1fr 1.1fr}.project.rev .shot{order:2}
+.shot{background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;min-height:200px;display:flex;align-items:center;justify-content:center;color:var(--muted)}
+.shot img{width:100%;display:block}
+.project h3{margin:0 0 8px;font-size:1.3rem}
+.project ul{padding-left:18px;color:var(--muted)}
+footer{padding:32px 0;text-align:center;color:var(--muted);border-top:1px solid var(--border);font-size:.9rem}
+@media(max-width:720px){.project,.project.rev{grid-template-columns:1fr}.project.rev .shot{order:0}nav .links a{margin-left:12px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <strong>Axel Bedogni Paz</strong>
+  <div class="links"><a href="#sobre-mi">Sobre mí</a><a href="#proyectos">Proyectos</a><a href="#contacto">Contacto</a></div>
+</nav></div></header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1>Desarrollador Full Stack Jr. que construye apps completas y automatiza lo repetitivo.</h1>
+    <p>Estudiante de Ingeniería de Software. Diseño la interfaz, modelo los datos y conecto los procesos para que todo funcione de punta a punta.</p>
+    <a class="btn" href="#proyectos">Ver proyectos</a>
+    <a class="btn alt" href="#contacto">Contactarme</a>
+  </div>
+
+  <section id="sobre-mi">
+    <h2>Sobre mí</h2>
+    <p>Soy Axel, estudiante de Ingeniería de Software en Córdoba, Argentina. Me gusta resolver problemas reales: desde una interfaz clara para quien la usa, hasta un proceso automático que le ahorra trabajo manual. Busco mi primera oportunidad como desarrollador para seguir creciendo en equipo.</p>
+    <p>Sé resolver: aplicaciones web con login y datos por usuario, dashboards con gráficos, y automatizaciones programadas que se conectan con una API y envían notificaciones.</p>
+    <div class="tags">
+      <span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>PostgreSQL</span>
+      <span>Supabase</span><span>Python</span><span>GitHub Actions</span><span>Git</span><span>Diseño de interfaces</span>
+    </div>
+  </section>
+
+  <section id="proyectos">
+    <h2>Proyectos</h2>
+
+    <article class="project">
+      <div class="shot"><img src="img/studytrack.png" alt="Dashboard de StudyTrack con gráficos de horas por materia" onerror="this.replaceWith('Captura: img/studytrack.png')"></div>
+      <div>
+        <h3>StudyTrack · Proyecto principal</h3>
+        <p>Panel para medir y organizar el estudio universitario: metas semanales por materia, cronómetro de sesiones, rachas y gráficos de progreso.</p>
+        <ul>
+          <li>Login y datos aislados por usuario (Row Level Security)</li>
+          <li>Dashboard con gráficos y cuenta regresiva de exámenes</li>
+          <li>React + TypeScript + Tailwind + PostgreSQL</li>
+        </ul>
+        <a class="btn" href="https://pixel-perfect-replay-25677.lovable.app" target="_blank" rel="noopener">Ver demo</a>
+        <a class="btn alt" href="https://github.com/Axel-B-P/studytrack" target="_blank" rel="noopener">Código</a>
+      </div>
+    </article>
+
+    <article class="project rev">
+      <div class="shot"><img src="img/notifier-mail.png" alt="Mail de resumen semanal enviado automáticamente por StudyTrack Notifier" onerror="this.replaceWith('Captura: img/notifier-mail.png')"></div>
+      <div>
+        <h3>StudyTrack Notifier · Automatización</h3>
+        <p>Proceso programado que consulta la API de StudyTrack y envía por mail un resumen semanal, recordatorios de inactividad y avisos antes de cada examen.</p>
+        <ul>
+          <li>Python + GitHub Actions (cron), sin servidores</li>
+          <li>Endpoint protegido por token y envío por Gmail SMTP</li>
+          <li>Reemplaza el seguimiento manual del progreso</li>
+        </ul>
+        <a class="btn" href="https://github.com/Axel-B-P/studytrack-notifier" target="_blank" rel="noopener">Ver repositorio</a>
+      </div>
+    </article>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p>¿Buscás un desarrollador junior? Escribime y lo hablamos.</p>
+    <a class="btn" href="mailto:axel.bedogni.paz@gmail.com">axel.bedogni.paz@gmail.com</a>
+    <a class="btn alt" href="https://github.com/Axel-B-P" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn alt" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a>
+  </section>
+</main>
+<footer>© 2026 Axel Bedogni Paz</footer>
+</body>
+</html>
